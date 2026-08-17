@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650634260215",
+    "project_id": "innovex-10ba1",
+    "storage_bucket": "innovex-10ba1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650634260215:android:ec9fcf68e7e4a1b009adf2",
+        "android_client_info": {
+          "package_name": "com.example.innovex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNsfw06j6nVKmOJUkBg_tgEKJr1YIalJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
